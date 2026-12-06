@@ -65,7 +65,7 @@ else
 fi
 
 # PATH
-export GOPATH="$HOME/projects/go"
+export GOPATH="$HOME/go"
 export PATH="$GOPATH/bin:$PATH"
 export GOPROXY="https://proxy.golang.org,direct"
 [ -d "/opt/homebrew/opt/openjdk/bin" ] && export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
